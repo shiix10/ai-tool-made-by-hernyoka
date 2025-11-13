@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Roblox AI Code Generator - Free Lua Script Generator</title>
+    <meta name="description" content="Generate Roblox Lua scripts with AI - No coding required. Create coins, speed pads, teleporters, and more!">
+    <link rel="stylesheet" href="roblox-styles.css">
+</head>
+<body>
+    <div class="container">
+        <div class="header">
+            <div class="logo">
+                <svg width="50" height="50" viewBox="0 0 50 50">
+                    <rect x="15" y="15" width="20" height="20" fill="none" stroke="url(#robloxGradient)" stroke-width="3" transform="rotate(45 25 25)"/>
+                    <defs>
+                        <linearGradient id="robloxGradient" x1="0%" y1="0%" x2="100%" y2="100%">
+                            <stop offset="0%" style="stop-color:#e74c3c;stop-opacity:1" />
+                            <stop offset="100%" style="stop-color:#c0392b;stop-opacity:1" />
+                        </linearGradient>
+                    </defs>
+                </svg>
+            </div>
+            <h1>Roblox AI Code Generator</h1>
+            <p class="subtitle">Generate Lua scripts with AI - No coding required</p>
+        </div>
+
+        <div class="main-section" id="mainSection">
+            <div class="prompt-section">
+                <h3>✨ What do you want to create?</h3>
+                <textarea id="promptInput" placeholder="Example: Create a sword tool that deals 25 damage when clicked and has a swing animation"></textarea>
+                
+                <div class="quick-prompts">
+                    <span class="quick-prompt-label">Quick ideas:</span>
+                    <button class="quick-prompt-btn" data-prompt="Create a coin collection system with a GUI counter">💰 Coin System</button>
+                    <button class="quick-prompt-btn" data-prompt="Make a speed boost pad that increases walkspeed to 50 for 5 seconds">⚡ Speed Pad</button>
+                    <button class="quick-prompt-btn" data-prompt="Create a teleporter that moves players to a specific location">🚪 Teleporter</button>
+                    <button class="quick-prompt-btn" data-prompt="Make a simple obby checkpoint system">🎯 Checkpoint</button>
+                </div>
+
+                <button class="generate-btn" id="generateBtn">
+                    <span class="btn-text">Generate Code</span>
+                    <span class="btn-icon">🤖</span>
+                </button>
+            </div>
+
+            <div class="output-section" id="outputSection" style="display: none;">
+                <div class="output-header">
+                    <h3>📝 Generated Code</h3>
+                    <button class="copy-btn" id="copyBtn">
+                        <span>📋 Copy Code</span>
+                    </button>
+                </div>
+                <pre><code id="codeOutput"></code></pre>
+                
+                <div class="instructions">
+                    <h4>How to use in Roblox Studio:</h4>
+                    <ol>
+                        <li>Copy the code above</li>
+                        <li>Open Roblox Studio</li>
+                        <li>Insert a Script or LocalScript in the appropriate location</li>
+                        <li>Paste the code and test!</li>
+                    </ol>
+                </div>
+            </div>
+
+            <div class="loading-section" id="loadingSection" style="display: none;">
+                <div class="loading-spinner"></div>
+                <p>AI is generating your code...</p>
+            </div>
+        </div>
+
+
+    </div>
+
+    <script src="roblox-script.js"></script>
+</body>
+</html>
